@@ -130,7 +130,7 @@ const LINE_VISITOR_PREP_LINKS = [
 const LINE_GOVERNMENT_BENEFIT_LINKS = [
   { label: "平日國旅優惠", uri: "https://www.taiwan.net.tw/m1.aspx?sNo=0044552" },
   { label: "臺南旅宿加碼抽", uri: "https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8840051" },
-  { label: "台灣好行拍照抽獎", uri: "https://admin.taiwan.net.tw/News/News?a=35&id=36574" },
+  { label: "運動幣優惠", uri: "https://500.gov.tw/FOAS/action/DiscountItem.action" },
   { label: "Taiwan PASS優惠", uri: "https://www.taiwan.net.tw/m1.aspx?sNo=0044550" },
 ];
 const LINE_JIAOXI_RECOMMENDATION_CATEGORIES = [
