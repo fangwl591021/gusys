@@ -129,7 +129,7 @@ const LINE_VISITOR_PREP_LINKS = [
 ];
 const LINE_GOVERNMENT_BENEFIT_LINKS = [
   { label: "平日國旅優惠", uri: "https://www.tad.gov.tw/m1.aspx?sNo=0044637" },
-  { label: "合法旅宿月月抽", uri: "https://www.tad.gov.tw/m1.aspx?sNo=0044655" },
+  { label: "礁溪溫泉季市集好康", uri: "https://www.e-land.gov.tw/News_Content.aspx?n=11419&s=412637&sms=12291" },
   { label: "宜蘭觀光工廠集章", uri: "https://travel.yilan.gov.tw/zh-tw/coupons/11/" },
   { label: "Taiwan PASS優惠", uri: "https://www.taiwan.net.tw/m1.aspx?sNo=0044550" },
 ];
