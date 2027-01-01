@@ -128,10 +128,10 @@ const LINE_VISITOR_PREP_LINKS = [
   { label: "宜蘭即時路況", uri: "https://ilcpb.ivs.hinet.net/public/ilcpb_live_cam" },
 ];
 const LINE_GOVERNMENT_BENEFIT_LINKS = [
-  { label: "平日國旅優惠", uri: "https://www.tad.gov.tw/m1.aspx?sNo=0044637" },
+  { label: "合法旅宿月月抽", uri: "https://www.necoast-nsa.gov.tw/Other-Announcements-Content.aspx?a=3775&e_date=&fromCnt=0&l=1&listid=3774&nid=2399&p=1&q=&s_date=" },
   { label: "連假國道客運85折", uri: "https://www.thb.gov.tw/News_Content_table.aspx?n=12181&s=312815" },
   { label: "宜蘭觀光工廠集章", uri: "https://travel.yilan.gov.tw/zh-tw/coupons/11/" },
-  { label: "Taiwan PASS優惠", uri: "https://www.taiwan.net.tw/m1.aspx?sNo=0044550" },
+  { label: "臺鐵青少年學生優惠", uri: "https://www.cip.gov.tw/zh-tw/news/data-list/EF33C0A18B5B5623/F6D85078DA0C54D4A4B571F18AE92066-info.html" },
 ];
 const LINE_JIAOXI_RECOMMENDATION_CATEGORIES = [
   { key: "food", label: "食｜在地美食", keyword: "礁溪推薦｜食", emoji: "🍜", title: "礁溪在地美食" },
